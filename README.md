@@ -30,6 +30,7 @@ https://leetcode.com/u/madhavkaus04/
 | [0150-evaluate-reverse-polish-notation](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0283-move-zeroes](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0283-move-zeroes) |
 | [0313-super-ugly-number](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0313-super-ugly-number) |
+| [0414-third-maximum-number](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0414-third-maximum-number) |
 | [0682-baseball-game](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0735-asteroid-collision) |
 | [0812-largest-triangle-area](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0812-largest-triangle-area) |
@@ -80,6 +81,7 @@ https://leetcode.com/u/madhavkaus04/
 | [0088-merge-sorted-array](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0148-sort-list) |
 | [0389-find-the-difference](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0389-find-the-difference) |
+| [0414-third-maximum-number](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0414-third-maximum-number) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
