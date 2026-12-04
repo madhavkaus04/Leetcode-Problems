@@ -102,6 +102,7 @@ https://leetcode.com/u/madhavkaus04/
 | [0150-evaluate-reverse-polish-notation](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0258-add-digits](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0258-add-digits) |
 | [0313-super-ugly-number](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0313-super-ugly-number) |
+| [0390-elimination-game](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0390-elimination-game) |
 | [0504-base-7](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0504-base-7) |
 | [0509-fibonacci-number](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0509-fibonacci-number) |
 | [0537-complex-number-multiplication](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0537-complex-number-multiplication) |
@@ -124,6 +125,7 @@ https://leetcode.com/u/madhavkaus04/
 | [0050-powx-n](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0050-powx-n) |
 | [0143-reorder-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0234-palindrome-linked-list) |
+| [0390-elimination-game](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0390-elimination-game) |
 | [0509-fibonacci-number](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0509-fibonacci-number) |
 ## Backtracking
 |  |
