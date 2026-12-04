@@ -33,6 +33,7 @@ https://leetcode.com/u/madhavkaus04/
 | [0682-baseball-game](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0735-asteroid-collision) |
 | [0812-largest-triangle-area](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0812-largest-triangle-area) |
+| [0817-linked-list-components](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0817-linked-list-components) |
 | [0875-koko-eating-bananas](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0875-koko-eating-bananas) |
 | [0941-valid-mountain-array](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0941-valid-mountain-array) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0950-reveal-cards-in-increasing-order) |
@@ -132,6 +133,7 @@ https://leetcode.com/u/madhavkaus04/
 | [0160-intersection-of-two-linked-lists](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0389-find-the-difference](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0389-find-the-difference) |
 | [0424-longest-repeating-character-replacement](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0424-longest-repeating-character-replacement) |
+| [0817-linked-list-components](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0817-linked-list-components) |
 | [1248-count-number-of-nice-subarrays](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1248-count-number-of-nice-subarrays) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -268,6 +270,7 @@ https://leetcode.com/u/madhavkaus04/
 | [0160-intersection-of-two-linked-lists](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0237-delete-node-in-a-linked-list) |
+| [0817-linked-list-components](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0817-linked-list-components) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Brainteaser
 |  |
