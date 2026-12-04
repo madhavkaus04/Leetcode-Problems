@@ -207,6 +207,7 @@ https://leetcode.com/u/madhavkaus04/
 | [0079-word-search](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0079-word-search) |
 | [0112-path-sum](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0144-binary-tree-preorder-traversal) |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [1306-jump-game-iii](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1306-jump-game-iii) |
 ## Binary Tree
 |  |
@@ -271,6 +272,7 @@ https://leetcode.com/u/madhavkaus04/
 | [0234-palindrome-linked-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0328-odd-even-linked-list) |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0817-linked-list-components](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0817-linked-list-components) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1669-merge-in-between-linked-lists](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1669-merge-in-between-linked-lists) |
@@ -385,4 +387,8 @@ https://leetcode.com/u/madhavkaus04/
 | [0649-dota2-senate](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0649-dota2-senate) |
 | [0936-stamping-the-sequence](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0936-stamping-the-sequence) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0950-reveal-cards-in-increasing-order) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 <!---LeetCode Topics End-->
