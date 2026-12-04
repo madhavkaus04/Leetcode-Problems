@@ -45,6 +45,7 @@ https://leetcode.com/u/madhavkaus04/
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1654-minimum-jumps-to-reach-home](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1654-minimum-jumps-to-reach-home) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2574-left-and-right-sum-differences](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/2574-left-and-right-sum-differences) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
@@ -134,6 +135,7 @@ https://leetcode.com/u/madhavkaus04/
 | [1346-check-if-n-and-its-double-exist](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1654-minimum-jumps-to-reach-home](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1654-minimum-jumps-to-reach-home) |
 ## String
 |  |
 | ------- |
@@ -349,6 +351,7 @@ https://leetcode.com/u/madhavkaus04/
 | ------- |
 | [0112-path-sum](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0112-path-sum) |
 | [1306-jump-game-iii](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1306-jump-game-iii) |
+| [1654-minimum-jumps-to-reach-home](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1654-minimum-jumps-to-reach-home) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
