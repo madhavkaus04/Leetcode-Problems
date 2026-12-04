@@ -101,6 +101,7 @@ https://leetcode.com/u/madhavkaus04/
 | [0149-max-points-on-a-line](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0258-add-digits](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0258-add-digits) |
+| [0282-expression-add-operators](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0282-expression-add-operators) |
 | [0313-super-ugly-number](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0313-super-ugly-number) |
 | [0390-elimination-game](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0390-elimination-game) |
 | [0504-base-7](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0504-base-7) |
@@ -136,6 +137,7 @@ https://leetcode.com/u/madhavkaus04/
 | [0039-combination-sum](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0040-combination-sum-ii) |
 | [0079-word-search](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0079-word-search) |
+| [0282-expression-add-operators](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0282-expression-add-operators) |
 ## Hash Table
 |  |
 | ------- |
@@ -165,6 +167,7 @@ https://leetcode.com/u/madhavkaus04/
 | [0043-multiply-strings](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0067-add-binary) |
 | [0079-word-search](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0079-word-search) |
+| [0282-expression-add-operators](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0282-expression-add-operators) |
 | [0389-find-the-difference](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0389-find-the-difference) |
 | [0424-longest-repeating-character-replacement](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0424-longest-repeating-character-replacement) |
 | [0504-base-7](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0504-base-7) |
