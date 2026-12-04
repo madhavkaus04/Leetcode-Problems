@@ -156,6 +156,7 @@ https://leetcode.com/u/madhavkaus04/
 | [0649-dota2-senate](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0649-dota2-senate) |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
 | [0830-positions-of-large-groups](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0830-positions-of-large-groups) |
+| [0936-stamping-the-sequence](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0936-stamping-the-sequence) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1108-defanging-an-ip-address](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1108-defanging-an-ip-address) |
 | [1154-day-of-the-year](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1154-day-of-the-year) |
@@ -188,6 +189,7 @@ https://leetcode.com/u/madhavkaus04/
 | [0234-palindrome-linked-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0735-asteroid-collision) |
+| [0936-stamping-the-sequence](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0936-stamping-the-sequence) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [3174-clear-digits](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/3174-clear-digits) |
@@ -305,6 +307,7 @@ https://leetcode.com/u/madhavkaus04/
 |  |
 | ------- |
 | [0649-dota2-senate](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0649-dota2-senate) |
+| [0936-stamping-the-sequence](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0936-stamping-the-sequence) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 ## Trie
@@ -372,5 +375,6 @@ https://leetcode.com/u/madhavkaus04/
 |  |
 | ------- |
 | [0649-dota2-senate](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0649-dota2-senate) |
+| [0936-stamping-the-sequence](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0936-stamping-the-sequence) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0950-reveal-cards-in-increasing-order) |
 <!---LeetCode Topics End-->
