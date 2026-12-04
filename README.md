@@ -106,6 +106,7 @@ https://leetcode.com/u/madhavkaus04/
 | [0504-base-7](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0504-base-7) |
 | [0509-fibonacci-number](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0509-fibonacci-number) |
 | [0537-complex-number-multiplication](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0537-complex-number-multiplication) |
+| [0779-k-th-symbol-in-grammar](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0779-k-th-symbol-in-grammar) |
 | [0812-largest-triangle-area](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0812-largest-triangle-area) |
 | [1025-divisor-game](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1025-divisor-game) |
 | [1154-day-of-the-year](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1154-day-of-the-year) |
@@ -127,6 +128,7 @@ https://leetcode.com/u/madhavkaus04/
 | [0234-palindrome-linked-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0234-palindrome-linked-list) |
 | [0390-elimination-game](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0390-elimination-game) |
 | [0509-fibonacci-number](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0509-fibonacci-number) |
+| [0779-k-th-symbol-in-grammar](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0779-k-th-symbol-in-grammar) |
 ## Backtracking
 |  |
 | ------- |
@@ -330,6 +332,7 @@ https://leetcode.com/u/madhavkaus04/
 | ------- |
 | [0067-add-binary](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0067-add-binary) |
 | [0389-find-the-difference](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0389-find-the-difference) |
+| [0779-k-th-symbol-in-grammar](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0779-k-th-symbol-in-grammar) |
 ## Combinatorics
 |  |
 | ------- |
