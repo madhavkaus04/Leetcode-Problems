@@ -29,6 +29,7 @@ https://leetcode.com/u/madhavkaus04/
 | [0149-max-points-on-a-line](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0162-find-peak-element](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0162-find-peak-element) |
+| [0229-majority-element-ii](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0283-move-zeroes) |
 | [0313-super-ugly-number](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0313-super-ugly-number) |
 | [0414-third-maximum-number](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0414-third-maximum-number) |
@@ -82,6 +83,7 @@ https://leetcode.com/u/madhavkaus04/
 | [0018-4sum](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0018-4sum) |
 | [0088-merge-sorted-array](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0148-sort-list) |
+| [0229-majority-element-ii](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0229-majority-element-ii) |
 | [0389-find-the-difference](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0414-third-maximum-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -152,6 +154,7 @@ https://leetcode.com/u/madhavkaus04/
 | [0141-linked-list-cycle](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0141-linked-list-cycle) |
 | [0149-max-points-on-a-line](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0149-max-points-on-a-line) |
 | [0160-intersection-of-two-linked-lists](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0160-intersection-of-two-linked-lists) |
+| [0229-majority-element-ii](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0229-majority-element-ii) |
 | [0389-find-the-difference](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0389-find-the-difference) |
 | [0424-longest-repeating-character-replacement](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0424-longest-repeating-character-replacement) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -195,6 +198,7 @@ https://leetcode.com/u/madhavkaus04/
 ## Counting Sort
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0229-majority-element-ii) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Binary Search
 |  |
@@ -430,4 +434,8 @@ https://leetcode.com/u/madhavkaus04/
 |  |
 | ------- |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
