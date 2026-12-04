@@ -62,6 +62,7 @@ https://leetcode.com/u/madhavkaus04/
 | [0086-partition-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0141-linked-list-cycle) |
+| [0148-sort-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0283-move-zeroes) |
@@ -76,6 +77,7 @@ https://leetcode.com/u/madhavkaus04/
 | ------- |
 | [0018-4sum](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0018-4sum) |
 | [0088-merge-sorted-array](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0148-sort-list) |
 | [0389-find-the-difference](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0389-find-the-difference) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -275,6 +277,7 @@ https://leetcode.com/u/madhavkaus04/
 | [0086-partition-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0086-partition-list) |
 | [0092-reverse-linked-list-ii](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0092-reverse-linked-list-ii) |
 | [0141-linked-list-cycle](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0141-linked-list-cycle) |
+| [0148-sort-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0237-delete-node-in-a-linked-list) |
@@ -341,6 +344,7 @@ https://leetcode.com/u/madhavkaus04/
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0148-sort-list) |
 ## Newton's Method
 |  |
 | ------- |
@@ -389,6 +393,7 @@ https://leetcode.com/u/madhavkaus04/
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0148-sort-list) |
 ## Tournament Sort
 |  |
 | ------- |
