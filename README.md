@@ -129,6 +129,7 @@ https://leetcode.com/u/madhavkaus04/
 | [0390-elimination-game](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0390-elimination-game) |
 | [0509-fibonacci-number](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0509-fibonacci-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0779-k-th-symbol-in-grammar) |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 ## Backtracking
 |  |
 | ------- |
@@ -178,6 +179,7 @@ https://leetcode.com/u/madhavkaus04/
 | [1154-day-of-the-year](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1154-day-of-the-year) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1446-consecutive-characters](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1446-consecutive-characters) |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [3174-clear-digits](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/3174-clear-digits) |
@@ -256,6 +258,7 @@ https://leetcode.com/u/madhavkaus04/
 | [0682-baseball-game](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0735-asteroid-collision) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0950-reveal-cards-in-increasing-order) |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [3174-clear-digits](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/3174-clear-digits) |
 | [3959-check-good-integer](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/3959-check-good-integer) |
 ## Bracket Sequences
