@@ -36,6 +36,7 @@ https://leetcode.com/u/madhavkaus04/
 | [0875-koko-eating-bananas](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0875-koko-eating-bananas) |
 | [0941-valid-mountain-array](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0941-valid-mountain-array) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0950-reveal-cards-in-increasing-order) |
+| [1000-minimum-cost-to-merge-stones](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1000-minimum-cost-to-merge-stones) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1248-count-number-of-nice-subarrays](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1248-count-number-of-nice-subarrays) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -220,6 +221,7 @@ https://leetcode.com/u/madhavkaus04/
 | [0313-super-ugly-number](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0313-super-ugly-number) |
 | [0509-fibonacci-number](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0509-fibonacci-number) |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
+| [1000-minimum-cost-to-merge-stones](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1000-minimum-cost-to-merge-stones) |
 | [1025-divisor-game](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1025-divisor-game) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 ## Longest Common Subsequence
@@ -290,6 +292,7 @@ https://leetcode.com/u/madhavkaus04/
 ## Prefix Sum
 |  |
 | ------- |
+| [1000-minimum-cost-to-merge-stones](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1000-minimum-cost-to-merge-stones) |
 | [1248-count-number-of-nice-subarrays](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
