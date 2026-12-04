@@ -68,6 +68,7 @@ https://leetcode.com/u/madhavkaus04/
 | [0876-middle-of-the-linked-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0876-middle-of-the-linked-list) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Sorting
 |  |
@@ -281,6 +282,7 @@ https://leetcode.com/u/madhavkaus04/
 | [0876-middle-of-the-linked-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/0876-middle-of-the-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1669-merge-in-between-linked-lists](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1669-merge-in-between-linked-lists) |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/madhavkaus04/Leetcode-Problems/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Brainteaser
 |  |
